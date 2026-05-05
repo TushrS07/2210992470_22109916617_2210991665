@@ -1,0 +1,3 @@
+Technique,Digit CER (%),Text CER (%),Avg Speed (ms),Overall Performance
+Tesseract,100.00,61.85,147.16,Moderate
+EasyOCR (CRNN),100.00,100.00,36.66,High
